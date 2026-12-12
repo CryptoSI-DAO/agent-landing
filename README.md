@@ -25,6 +25,7 @@
 - `README.md` — this file
 - `README-HISTORY.md` — why the Aug 2026 `agents` repo was archived
 - `announcement-drafts-2026-08.md` — preserved launch copy from the Aug 2026 package (references the archived repo and a domain that never went live; kept for reference only)
+- `brand/` — [CryptoSI DAO Agents brand pack v1](brand/README.md): locked logo (Variant C, two facing agent profiles forming an A), light/dark lockups, favicon suite, `brand-tokens.css`/`brand-tokens.json` design tokens, `brand-guide.pdf`. Colours: Agent Blue `#0062B1`, Deep Navy `#071628`, white.
 
 ## Deploy
 
