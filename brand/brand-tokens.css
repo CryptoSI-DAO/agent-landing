@@ -1,0 +1,12 @@
+:root{
+  --agents-blue:#0062B1;
+  --agents-white:#FFFFFF;
+  --agents-navy:#071628;
+  --agents-blue-10:#E6F0F8;
+  --agents-blue-20:#CCE0F1;
+  --agents-ink:#0B1F33;
+  --agents-font-display:"Inter","Poppins",system-ui,sans-serif;
+  --agents-font-body:"Inter",system-ui,sans-serif;
+}
+[data-theme="dark"]{--agents-bg:var(--agents-navy);--agents-fg:var(--agents-white);}
+[data-theme="light"]{--agents-bg:var(--agents-white);--agents-fg:var(--agents-blue);}
